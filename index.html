@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10091f">
+    <title>Sedat ❤️ Nisa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars" id="stars"></div>
+    <div class="meteor"></div>
+    <div class="ambient-glow"></div>
+
+    <button class="music-button" id="musicButton">
+        ♫ Müziği Aç
+    </button>
+
+    <audio id="backgroundMusic" loop>
+        <source src="music/love.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- AÇILIŞ -->
+    <section class="screen active" id="home">
+        <div class="content">
+            <p class="eyebrow">KÜÇÜK BİR SÜRPRİZİN VAR</p>
+
+            <h1 class="main-title">
+                SEDAT <span>♥</span> NİSA
+            </h1>
+
+            <p class="subtitle">
+                Bazı hikâyeler iyi ki başlar...
+            </p>
+
+            <div class="hero-flower">🌹</div>
+
+            <button class="primary-button" data-go="garden">
+                Küçük dünyamıza gir ✨
+            </button>
+
+            <p class="hint">Ses için müzik düğmesine dokunabilirsin</p>
+        </div>
+    </section>
+
+    <!-- ÇİÇEK BAHÇESİ -->
+    <section class="screen" id="garden">
+        <div class="content">
+            <p class="eyebrow">SADECE SANA AİT</p>
+            <h2>Bir çiçek bahçesi 🌷</h2>
+
+            <p class="description">
+                Her dokunuşunda senin için yeni bir çiçek açsın.
+            </p>
+
+            <div class="flower-garden" id="flowerGarden">
+                <button class="garden-flower">🌷</button>
+                <button class="garden-flower">🌹</button>
+                <button class="garden-flower">🌸</button>
+            </div>
+
+            <p id="flowerMessage" class="small-message">
+                Çiçeklere dokun bakalım...
+            </p>
+
+            <button class="primary-button" data-go="reasons">
+                Bir sonraki sürpriz 💗
+            </button>
+        </div>
+    </section>
+
+    <!-- SEVGİ SEBEPLERİ -->
+    <section class="screen" id="reasons">
+        <div class="content">
+            <p class="eyebrow">KÜÇÜK BİR İTİRAF</p>
+            <h2>Seni neden seviyorum?</h2>
+
+            <div class="reason-card">
+                <span class="card-heart">♥</span>
+                <p id="reasonText">
+                    Hazır olduğunda butona dokun...
+                </p>
+            </div>
+
+            <button class="primary-button" id="reasonButton">
+                Bir sebep daha ❤️
+            </button>
+
+            <button class="secondary-button" data-go="letter">
+                Sana bir mektubum var 💌
+            </button>
+        </div>
+    </section>
+
+    <!-- AŞK MEKTUBU -->
+    <section class="screen" id="letter">
+        <div class="content">
+            <p class="eyebrow">KALBİMDEN SANA</p>
+            <h2>Bir mektup...</h2>
+
+            <button class="envelope" id="envelope">
+                <span>💌</span>
+                <small>Açmak için dokun</small>
+            </button>
+
+            <div class="letter-paper hidden" id="letterPaper">
+                <h3>Canım Sevgilim...</h3>
+
+                <p id="letterContent">
+                    Bu Hayatta Sahip Olduğum En Güzel Şey Sensin.
+                </p>
+
+                <p class="signature">
+                    Sevgiyle, Sedat ❤️
+                </p>
+            </div>
+
+            <button class="primary-button" data-go="memories">
+                Bir sürpriz daha ✨
+            </button>
+        </div>
+    </section>
+
+    <!-- KÜÇÜK SÜRPRİZLER -->
+    <section class="screen" id="memories">
+        <div class="content">
+            <p class="eyebrow">BİRAZ MERAK ETTİN Mİ?</p>
+            <h2>Sana sakladığım şeyler var...</h2>
+
+            <p class="description">
+                Aşağıdaki kutulara dokun ve sürprizlerini keşfet.
+            </p>
+
+            <div class="surprise-grid">
+                <button class="surprise-card" data-message="BURAYA 1. SÜRPRİZ MESAJINI YAZ">
+                    🎁
+                    <span>Birinci kutu</span>
+                </button>
+
+                <button class="surprise-card" data-message="BURAYA 2. SÜRPRİZ MESAJINI YAZ">
+                    💗
+                    <span>İkinci kutu</span>
+                </button>
+
+                <button class="surprise-card" data-message="BURAYA 3. SÜRPRİZ MESAJINI YAZ">
+                    🌹
+                    <span>Üçüncü kutu</span>
+                </button>
+            </div>
+
+            <button class="primary-button" data-go="final">
+                Son sürprizi gör... 💝
+            </button>
+        </div>
+    </section>
+
+    <!-- SON SÜRPRİZ -->
+    <section class="screen" id="final">
+        <div class="content">
+            <p class="eyebrow">VE SON OLARAK...</p>
+
+            <div class="infinity">∞</div>
+
+            <h2>Bir dilek tut sevgilim...</h2>
+
+            <p class="description">
+                Bu Sürprizlerin Sonu Değil, Sadece Başlangıcıdır.
+            </p>
+
+            <button class="primary-button" id="finalButton">
+                Sürprizi aç ❤️
+            </button>
+
+            <p id="finalMessage" class="final-message hidden">
+             İyiki varsın, İyiki Hayatımdasın.
+            </p>
+
+            <p class="signature final-signature">
+                Sedat ❤️ Nisa
+            </p>
+        </div>
+    </section>
+
+    <!-- MESAJ PENCERESİ -->
+    <div class="modal hidden" id="messageModal">
+        <div class="modal-box">
+            <button class="close-button" id="closeModal">×</button>
+            <div class="modal-heart">💗</div>
+            <p id="modalMessage"></p>
+            <button class="primary-button" id="modalOk">Kapat</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
